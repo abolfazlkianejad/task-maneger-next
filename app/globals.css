@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root {
+  direction: rtl;
+}
+@font-face {
+  font-family: "Vazir";
+  src: url("../font/Vazir-Thin.woff2") format("woff2");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vazir";
+  src: url("../font/Vazir-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vazir";
+  src: url("../font/Vazir-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* اعمال فونت در کل پروژه */
+html,
+body {
+  font-family: "Vazir", sans-serif;
+  direction: rtl;
+  margin: 0;
+  padding: 0;
+}
+
+/* Light mode */
+:root {
+  --background: 255 255 255;
+  --btn-primary: #3b82f6;
+  --btn-danger: #ef4444;
+  --btn-success: rgb(124, 219, 159);
+  --sc-high: #fde8e8;
+  --sc-low: #dcfce7;
+  --sc-medium: #fef9c3;
+  --card-task: #ffffff5e;
+  --navbar: #e5e7eb;
+}
+/* Dark mode */
+.dark {
+  --background: 0 0 0;
+  --btn-primary: #3b82f6;
+  --btn-danger: #ef4444;
+  --btn-success: rgb(35, 144, 75);
+  --sc-high: #3f1d1d;
+  --sc-low: #1a3b27;
+  --sc-medium: #3a3412;
+  --card-task: #0707072c;
+  --navbar: #0f172a;
+}
+body {
+  background: rgb(var(--background));
+}
+.dark body {
+  background: rgb(var(--background));
+}
+html {
+  direction: rtl;
+  unicode-bidi: plaintext;
+}
